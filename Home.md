@@ -2,4 +2,4 @@
 
 
 ## Debugger Configuration
-![](./debugger_cfg.png)
+![](https://github.com/yhoazk/OperativeSystemsIteso/blob/master/debugger_cfg.png)
